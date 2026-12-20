@@ -2,8 +2,9 @@
   "name": "biosignal-viewer",
   "displayName": "Biosignal Viewer",
   "description": "EDF viewer for VS Code: open EDF, EDF+ and BDF recordings (EEG, ECG, EMG, sleep and other biosignals) as scrollable signal traces.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "knspap",
+  "icon": "media/icon.png",
   "license": "MIT",
   "repository": {
     "type": "git",
