@@ -1,0 +1,68 @@
+{
+  "name": "biosignal-viewer",
+  "displayName": "Biosignal Viewer",
+  "description": "EDF viewer for VS Code: open EDF, EDF+ and BDF recordings (EEG, ECG, EMG, sleep and other biosignals) as scrollable signal traces.",
+  "version": "0.1.1",
+  "publisher": "knspap",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KonstantinosPapadopoulos/biosignal-viewer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KonstantinosPapadopoulos/biosignal-viewer/issues"
+  },
+  "homepage": "https://github.com/KonstantinosPapadopoulos/biosignal-viewer#readme",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Visualization",
+    "Data Science"
+  ],
+  "keywords": [
+    "edf",
+    "edf viewer",
+    "edf+",
+    "bdf",
+    "eeg",
+    "eeg viewer",
+    "ecg",
+    "emg",
+    "biosignal",
+    "polysomnography",
+    "sleep",
+    "neuroscience",
+    "bci",
+    "signal viewer"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "biosignalViewer.viewer",
+        "displayName": "Biosignal Viewer",
+        "selector": [
+          {
+            "filenamePattern": "*.edf"
+          },
+          {
+            "filenamePattern": "*.EDF"
+          },
+          {
+            "filenamePattern": "*.bdf"
+          },
+          {
+            "filenamePattern": "*.BDF"
+          }
+        ],
+        "priority": "default"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node dev/test.js",
+    "preview": "node dev/preview.js",
+    "package": "npx --yes @vscode/vsce package"
+  }
+}
